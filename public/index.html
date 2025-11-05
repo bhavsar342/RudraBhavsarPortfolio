@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+  <link rel="stylesheet" as="style" onload="this.rel='stylesheet'"
+    href="https://fonts.googleapis.com/css2?display=swap&family=Noto+Sans:wght@400;500;700;900&family=Space+Grotesk:wght@400;500;700" />
+
+  <title>Rudra Bhavsar portfolio</title>
+  <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="relative flex size-full min-h-screen flex-col bg-[#101e23] dark group/design-root overflow-x-hidden"
+    style='font-family: "Space Grotesk", "Noto Sans", sans-serif;'>
+    <div class="layout-container flex h-full grow flex-col">
+      <header class="flex items-center justify-between border-b border-[#223f49] px-10 py-3 bg-[#101e23]">
+        <!-- Left Logo and Name -->
+        <div class="flex items-center gap-3 text-white">
+          <div class="w-5 h-5">
+            <!-- SVG Logo -->
+            <svg viewBox="0 0 48 48" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z">
+              </path>
+            </svg>
+          </div>
+          <h1 class="text-lg font-bold">Rudra Bhavsar</h1>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm text-white font-medium">
+          <a href="#about" class="hover:text-[#0cb9f2]">About Me</a>
+          <a href="#project" class="hover:text-[#0cb9f2]">Projects</a>
+          <a href="#skill" class="hover:text-[#0cb9f2]">Skills</a>
+          <a href="#contact" class="hover:text-[#0cb9f2]">Contact</a>
+        </nav>
+
+        <!-- Social Buttons -->
+        <div class="flex gap-2">
+          <a href="https://github.com/bhavsar342" target="_blank"
+            class="flex items-center justify-center h-10 w-10 rounded-xl bg-[#2b3540] hover:bg-[#3a4752]">
+            <!-- GitHub Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" width="20px" height="20px"
+              viewBox="0 0 256 256">
+              <path
+                d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z">
+              </path>
+            </svg>
+          </a>
+
+          <a href="https://www.linkedin.com/in/rudra-bhavsar-1020b2225/" target="_blank"
+            class="flex items-center justify-center h-10 w-10 rounded-xl bg-[#2b3540] hover:bg-[#3a4752]">
+            <!-- LinkedIn Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" width="20px" height="20px"
+              viewBox="0 0 256 256">
+              <path
+                d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z">
+              </path>
+            </svg>
+          </a>
+        </div>
+      </header>
+
+      <!-- Hero Section -->
+      <div class="px-40 flex flex-1 justify-center py-5">
+        <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+          <div class="@container">
+            <div class="@[480px]:p-4">
+              <div
+                class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-lg items-start justify-end px-4 pb-10 @[480px]:px-10"
+                style='background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.4)), url("portfolio.jpg")'>
+                <div class="flex flex-col gap-2 text-left">
+                  <h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl">
+                    Hi, I'm Rudra, a Java Developer
+                  </h1>
+                  <h2 class="text-white text-sm font-normal @[480px]:text-base">
+                    Motivated and detail-oriented Java Developer with strong experience in frontend and backend
+                    technologies. Passionate about building scalable, efficient, and user-friendly applications.
+                  </h2>
+                  <div class="flex gap-4 mt-6">
+                    <!-- View Projects Button -->
+                    <a href="#projects"
+                      class="px-6 py-2 bg-[#00ffee] text-black font-semibold rounded-md hover:bg-[#00ddcc] transition">
+                      View Projects
+                    </a>
+
+                    <!-- Resume Download Button -->
+                    <a href="Rudra Bhavsar Resume.pdf" download
+                      class="px-6 py-2 border border-[#00ffee] text-[#00ffee] font-semibold rounded-md hover:bg-[#00ffee] hover:text-black transition">
+                      Download Resume
+                    </a>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- About Section -->
+              <!-- <section id="about" class="text-white py-16"> -->
+              <!-- Add your content here -->
+              <!-- <h2 class="text-2xl font-bold mb-4">About Me</h2>
+            <p>Add details about yourself.</p>
+          </section> -->
+
+              <h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">About Me
+              </h2>
+              <p class="text-white text-base font-normal leading-normal pb-3 pt-1 px-4">
+                I'm a software developer with a focus on web and mobile applications. My expertise lies in creating
+                scalable
+                and efficient solutions that meet the needs of users and
+                businesses alike. I'm proficient in a variety of programming languages and frameworks, and I'm always
+                learning new technologies to stay at the forefront of the
+                industry. My approach combines technical skill with creative problem-solving to deliver exceptional
+                results.
+              </p>
+
+              <!-- Projects Section -->
+              <!-- <section id="projects" class="text-white py-16">
+            <h2 class="text-2xl font-bold mb-4">Projects</h2>
+            <p>Your project content goes here...</p>
+          </section> -->
+
+              <h2 id="project"
+                class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">
+                Projects</h2>
+              <div class="p-4">
+                <div class="flex items-stretch justify-between gap-4 rounded-lg">
+                  <div class="flex flex-[2_2_0px] flex-col gap-4">
+                    <div class="flex flex-col gap-1">
+                      <p class="text-white text-base font-bold leading-tight">Shree narayan laser works (Freelance
+                        Project)
+                      </p>
+                      <p class="text-[#90bccb] text-sm font-normal leading-normal">
+                        A full-featured e-commerce platform with user authentication, product management, and payment
+                        integration. Built with a focus on performance and scalability.
+                      </p>
+                    </div>
+                    <a href="https://shreenarayanlaserprinting.netlify.app/" target="_blank" rel="noopener noreferrer"
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-8 px-4 flex-row-reverse bg-[#223f49] text-white pr-2 gap-1 text-sm font-medium leading-normal w-fit">
+                      <div class="text-white" data-icon="ArrowRight" data-size="18px" data-weight="regular">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18px" height="18px" fill="currentColor"
+                          viewBox="0 0 256 256">
+                          <path
+                            d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z">
+                          </path>
+                        </svg>
+                      </div>
+                      <span class="truncate">View Project</span>
+                    </a>
+
+                  </div>
+                  <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1"
+                    style='background-image: url("Shreenarayan.png");'>
+                  </div>
+                </div>
+              </div>
+              <div class="p-4">
+                <div class="flex items-stretch justify-between gap-4 rounded-lg">
+                  <div class="flex flex-[2_2_0px] flex-col gap-4">
+                    <div class="flex flex-col gap-1">
+                      <p class="text-white text-base font-bold leading-tight">Salon Master POS System</p>
+                      <p class="text-[#90bccb] text-sm font-normal leading-normal">
+                        Salon Master is a comprehensive POS system designed specifically for salons and spas. It offers
+                        features like
+                        appointment scheduling, customer management, payment processing, and reporting to enhance
+                        operations
+                        and customer experience.
+                      </p>
+                    </div>
+                    <a href="https://github.com/bhavsar342/SalonMater-POS-Softwear" target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-8 px-4 flex-row-reverse bg-[#223f49] text-white pr-2 gap-1 text-sm font-medium leading-normal w-fit">
+                      <div class="text-white" data-icon="ArrowRight" data-size="18px" data-weight="regular">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18px" height="18px" fill="currentColor"
+                          viewBox="0 0 256 256">
+                          <path
+                            d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z">
+                          </path>
+                        </svg>
+                      </div>
+                      <span class="truncate">View Project</span>
+                    </a>
+                  </div>
+                  <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1"
+                    style='background-image: url("Salon-master.png");'>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-4">
+                <div class="flex items-stretch justify-between gap-4 rounded-lg">
+                  <div class="flex flex-[2_2_0px] flex-col gap-4">
+                    <div class="flex flex-col gap-1">
+                      <p class="text-white text-base font-bold leading-tight">Vision Eyewear Website</p>
+                      <p class="text-[#90bccb] text-sm font-normal leading-normal">
+                        Vision Eyewear is an e-commerce website for eyeglasses with customer and admin login. Customers
+                        can
+                        browse products, add to cart, place orders, and use a dummy payment module. Admins can manage
+                        products, view customer details, edit product info, and monitor all items in the system.
+                      </p>
+                    </div>
+                    <a href="https://github.com/bhavsar342/Vision-Eyewear-Website" target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-8 px-4 flex-row-reverse bg-[#223f49] text-white pr-2 gap-1 text-sm font-medium leading-normal w-fit">
+                      <div class="text-white" data-icon="ArrowRight" data-size="18px" data-weight="regular">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18px" height="18px" fill="currentColor"
+                          viewBox="0 0 256 256">
+                          <path
+                            d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z">
+                          </path>
+                        </svg>
+                      </div>
+                      <span class="truncate">View Project</span>
+                    </a>
+                  </div>
+                  <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1"
+                    style='background-image: url("Vision.png");'>
+                  </div>
+                </div>
+              </div>
+
+
+
+              <!-- Skills Section -->
+              <!-- <section id="skills" class="text-white py-16">
+            <h2 class="text-2xl font-bold mb-4">Skills</h2>
+            <p>Your skills content goes here...</p>
+          </section> -->
+
+              <h2 id="skill" class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">
+                Skills</h2>
+              <div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-3 p-4">
+                <div class="flex flex-1 gap-3 rounded-lg border border-[#315a68] bg-[#182d34] p-4 flex-col">
+                  <div class="text-white" data-icon="Code" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor"
+                      viewBox="0 0 256 256">
+                      <path
+                        d="M69.12,94.15,28.5,128l40.62,33.85a8,8,0,1,1-10.24,12.29l-48-40a8,8,0,0,1,0-12.29l48-40a8,8,0,0,1,10.24,12.3Zm176,27.7-48-40a8,8,0,1,0-10.24,12.3L227.5,128l-40.62,33.85a8,8,0,1,0,10.24,12.29l48-40a8,8,0,0,0,0-12.29ZM162.73,32.48a8,8,0,0,0-10.25,4.79l-64,176a8,8,0,0,0,4.79,10.26A8.14,8.14,0,0,0,96,224a8,8,0,0,0,7.52-5.27l64-176A8,8,0,0,0,162.73,32.48Z">
+                      </path>
+                    </svg>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h2 class="text-white text-base font-bold leading-tight">Programming Languages</h2>
+                    <p class="text-[#90bccb] text-sm font-normal leading-normal">Html,Css,JavaScript, Python, Java</p>
+                  </div>
+                </div>
+                <div class="flex flex-1 gap-3 rounded-lg border border-[#315a68] bg-[#182d34] p-4 flex-col">
+                  <div class="text-white" data-icon="Database" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor"
+                      viewBox="0 0 256 256">
+                      <path
+                        d="M128,24C74.17,24,32,48.6,32,80v96c0,31.4,42.17,56,96,56s96-24.6,96-56V80C224,48.6,181.83,24,128,24Zm80,104c0,9.62-7.88,19.43-21.61,26.92C170.93,163.35,150.19,168,128,168s-42.93-4.65-58.39-13.08C55.88,147.43,48,137.62,48,128V111.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64ZM69.61,53.08C85.07,44.65,105.81,40,128,40s42.93,4.65,58.39,13.08C200.12,60.57,208,70.38,208,80s-7.88,19.43-21.61,26.92C170.93,115.35,150.19,120,128,120s-42.93-4.65-58.39-13.08C55.88,99.43,48,89.62,48,80S55.88,60.57,69.61,53.08ZM186.39,202.92C170.93,211.35,150.19,216,128,216s-42.93-4.65-58.39-13.08C55.88,195.43,48,185.62,48,176V159.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64V176C208,185.62,200.12,195.43,186.39,202.92Z">
+                      </path>
+                    </svg>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h2 class="text-white text-base font-bold leading-tight">Databases</h2>
+                    <p class="text-[#90bccb] text-sm font-normal leading-normal">MySQL, PostgreSQL, MongoDB</p>
+                  </div>
+                </div>
+                <div class="flex flex-1 gap-3 rounded-lg border border-[#315a68] bg-[#182d34] p-4 flex-col">
+                  <div class="text-white" data-icon="Database" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor"
+                      viewBox="0 0 256 256">
+                      <path
+                        d="M128,24C74.17,24,32,48.6,32,80v96c0,31.4,42.17,56,96,56s96-24.6,96-56V80C224,48.6,181.83,24,128,24Zm80,104c0,9.62-7.88,19.43-21.61,26.92C170.93,163.35,150.19,168,128,168s-42.93-4.65-58.39-13.08C55.88,147.43,48,137.62,48,128V111.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64ZM69.61,53.08C85.07,44.65,105.81,40,128,40s42.93,4.65,58.39,13.08C200.12,60.57,208,70.38,208,80s-7.88,19.43-21.61,26.92C170.93,115.35,150.19,120,128,120s-42.93-4.65-58.39-13.08C55.88,99.43,48,89.62,48,80S55.88,60.57,69.61,53.08ZM186.39,202.92C170.93,211.35,150.19,216,128,216s-42.93-4.65-58.39-13.08C55.88,195.43,48,185.62,48,176V159.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64V176C208,185.62,200.12,195.43,186.39,202.92Z">
+                      </path>
+                    </svg>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h2 class="text-white text-base font-bold leading-tight">Backend Development</h2>
+                    <p class="text-[#90bccb] text-sm font-normal leading-normal">Node.js, MongoDB, SQL</p>
+                  </div>
+                </div>
+                <div class="flex flex-1 gap-3 rounded-lg border border-[#315a68] bg-[#182d34] p-4 flex-col">
+                  <div class="text-white" data-icon="DeviceMobile" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor"
+                      viewBox="0 0 256 256">
+                      <path
+                        d="M176,16H80A24,24,0,0,0,56,40V216a24,24,0,0,0,24,24h96a24,24,0,0,0,24-24V40A24,24,0,0,0,176,16ZM72,64H184V192H72Zm8-32h96a8,8,0,0,1,8,8v8H72V40A8,8,0,0,1,80,32Zm96,192H80a8,8,0,0,1-8-8v-8H184v8A8,8,0,0,1,176,224Z">
+                      </path>
+                    </svg>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <h2 class="text-white text-base font-bold leading-tight">Mobile Development</h2>
+                    <p class="text-[#90bccb] text-sm font-normal leading-normal">Java, Android studio</p>
+                  </div>
+                </div>
+              </div>
+
+
+
+              <!-- Contact Section -->
+              <h2 id="contact"
+                class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">
+                Contact</h2>
+
+              <form id="contactForm" action="https://getform.io/f/bkknwrlb" method="POST" class="max-w-[480px] px-4">
+                <!-- Hidden settings -->
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://your-site.netlify.app/thankyou.html">
+
+                <!-- Name -->
+                <div class="py-3">
+                  <label class="flex flex-col">
+                    <p class="text-white text-base font-medium pb-2">Name</p>
+                    <input type="text" name="name" placeholder="Your Name" required
+                      class="form-input rounded-lg text-white border-none bg-[#223f49] h-14 p-4 placeholder:text-[#90bccb]" />
+                  </label>
+                </div>
+
+                <!-- Email -->
+                <div class="py-3">
+                  <label class="flex flex-col">
+                    <p class="text-white text-base font-medium pb-2">Email</p>
+                    <input type="email" name="email" placeholder="Your Email" required
+                      class="form-input rounded-lg text-white border-none bg-[#223f49] h-14 p-4 placeholder:text-[#90bccb]" />
+                  </label>
+                </div>
+
+                <!-- Message -->
+                <div class="py-3">
+                  <label class="flex flex-col">
+                    <p class="text-white text-base font-medium pb-2">Message</p>
+                    <textarea name="message" placeholder="Your Message" required
+                      class="form-input rounded-lg text-white border-none bg-[#223f49] min-h-36 p-4 placeholder:text-[#90bccb] resize-none"></textarea>
+                  </label>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="py-3 text-end">
+                  <button type="submit"
+                    class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#0cb9f2] text-[#101e23] text-sm font-bold leading-normal tracking-[0.015em]">
+                    <span class="truncate">Send Message</span>
+                  </button>
+                </div>
+              </form>
+
+              <!-- JS to Clear Form After Submission -->
+              <script>
+                document.getElementById('contactForm').addEventListener('submit', function (e) {
+                  setTimeout(() => {
+                    this.reset(); // clears form fields
+                    alert('Your message has been sent!');
+                  }, 100); // delay to allow submission
+                });
+              </script>
+
+              <h2 id="contact"
+                class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">
+                Contact
+              </h2>
+
+              <!-- Visible Contact Info -->
+              <div class="px-4 pb-4 text-white text-sm leading-relaxed">
+                <p><strong>Phone:</strong> <a href="tel:981491874" class="text-[#0cb9f2] hover:underline">9081491874</a>
+                </p>
+                <p><strong>Email:</strong> <a href="mailto:bhavsarrudra342@gmail.com"
+                    class="text-[#0cb9f2] hover:underline">bhavsarrudra342@gmail.com</a></p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+</body>
+
+</html>
